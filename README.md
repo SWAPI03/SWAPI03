@@ -2,11 +2,11 @@
 
 <img src="assets/header.svg" alt="Swapnil Yadav: ML Engineer, Data Scientist, AI Builder" width="100%" />
 
-<a href="https://github.com/SWAPI03"><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3000&pause=900&color=D6301F&center=true&vCenter=true&width=640&lines=Building+explainable+AI+and+LLM+tools;Kaggle+Bronze+Medalist+(top+8%25+of+3%2C947+teams);Ex-ML+Intern+%40+FlyRank+AI;Merged+PRs+in+crewAI+and+Composio;B.Tech+CSE+(AI+%26+DS)+%40+IIIT+Manipur;250%2B+LeetCode+problems+solved" alt="Typing intro" /></a>
+<a href="https://github.com/SWAPI03"><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3000&pause=900&color=D6301F&center=true&vCenter=true&width=640&lines=Building+security+ML+and+LLM+tools;Kaggle+Competitions+Expert+(1+silver%2C+1+bronze);Ex-ML+Intern+%40+FlyRank+AI;9+merged+PRs+in+crewAI%2C+Phoenix%2C+redis-py+%2B+more;B.Tech+CSE+(AI+%26+DS)+%40+IIIT+Manipur;250%2B+LeetCode+problems+solved" alt="Typing intro" /></a>
 
 <a href="https://www.linkedin.com/in/swapnil-yadav1"><img src="https://img.shields.io/badge/LinkedIn-121212?style=for-the-badge&logo=linkedin&logoColor=F2EDE3" alt="LinkedIn" /></a>
 <a href="mailto:swapnil300303@gmail.com"><img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=F2EDE3" alt="Email" /></a>
-<a href="https://www.kaggle.com/swapiy"><img src="https://img.shields.io/badge/Kaggle-Bronze_Medalist-B5712F?style=for-the-badge&logo=kaggle&logoColor=F2EDE3&labelColor=121212" alt="Kaggle" /></a>
+<a href="https://www.kaggle.com/swapiy"><img src="https://img.shields.io/badge/Kaggle-Competitions_Expert-6F695F?style=for-the-badge&logo=kaggle&logoColor=F2EDE3&labelColor=121212" alt="Kaggle Competitions Expert" /></a>
 <a href="https://leetcode.com/u/Swpai30"><img src="https://img.shields.io/badge/LeetCode-250%2B_Solved-D6301F?style=for-the-badge&logo=leetcode&logoColor=F2EDE3&labelColor=121212" alt="LeetCode" /></a>
 
 </div>
@@ -19,23 +19,24 @@
 class Swapnil:
     based_in  = "Lucknow, India"
     studying  = "B.Tech CSE (AI & DS) @ IIIT Manipur, 2023-27, CGPA 8.31"
-    interned  = ["ML Intern @ FlyRank AI", "Data Science Intern @ DecodeLabs"]
-    focus     = ["explainable AI", "computer vision", "LLM apps", "MLOps"]
+    interned  = ["ML Intern @ FlyRank AI", "Data Science Virtual Intern @ DecodeLabs"]
+    capstone  = "MIRAGE: do malware image classifiers survive unseen families?"
     building  = "CVE Copilot, an LLM assistant for vulnerability triage"
+    focus     = ["security ML", "computer vision", "LLM apps", "MLOps"]
     learning  = ["RAG", "fine-tuning", "agents"]
-    open_to   = ["SWE / ML internships", "open source", "interesting ML problems"]
+    open_to   = ["6-month ML internships from Jan 2027", "full-time ML roles", "open source"]
 ```
 
-I like ML that can explain itself: Grad-CAM heatmaps, SHAP values, evals with real numbers behind them. Most of my projects end in an app or a dashboard, not just a notebook.
+I care about whether a model learned the task or just memorized the data. In MIRAGE, a malware classifier that scores 0.99 macro-F1 on a random split drops to 0.13 on malware families it never saw. At FlyRank, a CTR model's signal (R² 0.14) disappeared on held-out clients. Most of my projects end in an app, a benchmark or a dashboard, not just a notebook.
 
 <img src="assets/titles/02-work.svg" width="100%" alt="Featured work" />
 
-<a href="https://github.com/SWAPI03?tab=repositories"><img src="assets/featured.svg" width="100%" alt="Featured projects. CH.01 CVE Copilot: LLM assistant for CVE triage, 100% within one severity level, about 0.07 INR per CVE. CH.02 Chest X-Ray Pneumonia Detection: DenseNet121 + Grad-CAM in TensorFlow/Keras, 0.94 test AUC, 99.7% pneumonia recall, 84.6% accuracy. CH.03 Reliability-Aware AutoML: trust-weighted training tested on 60K+ rows across 4 datasets. CH.04 Telco Churn: 0.84 ROC-AUC, churn recall raised from 0.51 to 0.78." /></a>
+<a href="https://github.com/SWAPI03?tab=repositories"><img src="assets/featured.svg" width="100%" alt="Featured projects. CH.01 CVE Copilot: LLM assistant for CVE triage, 100% within one severity level, about 0.07 INR per CVE. CH.02 MIRAGE: image-based malware classifiers in TensorFlow/Keras re-tested on malware families never seen in training; macro-F1 falls from 0.99 on a random split to 0.13 on unseen families. CH.03 Reliability-Aware AutoML: trust-weighted training tested on 60K+ rows across 4 datasets. CH.04 Telco Churn: 0.84 ROC-AUC, churn recall raised from 0.51 to 0.78." /></a>
 
 <p align="center">
   <b>READ ▸</b>
   <a href="https://github.com/SWAPI03/cve-copilot"><code>CH.01 CVE Copilot</code></a> ·
-  <a href="https://github.com/SWAPI03/Chest_Xray_Disease_Detection"><code>CH.02 Chest X-Ray</code></a> ·
+  <a href="https://github.com/SWAPI03/malware-familydisjoint-benchmark"><code>CH.02 MIRAGE</code></a> ·
   <a href="https://github.com/SWAPI03/reliability-automl"><code>CH.03 Reliability AutoML</code></a> ·
   <a href="https://github.com/SWAPI03/telco-churn-prediction"><code>CH.04 Telco Churn</code></a>
 </p>
@@ -49,57 +50,76 @@ I like ML that can explain itself: Grad-CAM heatmaps, SHAP values, evals with re
 | [Fake News Detection](https://github.com/SWAPI03/Fake_News_Detection_NLP) | TF-IDF + Linear SVM on 44K news articles, 99.6% accuracy | `scikit-learn` `NLTK` |
 | [Walmart Sales Forecasting](https://github.com/SWAPI03/WALMART-SALES-FORECASTING) | Weekly sales forecasts across stores and departments | `Pandas` `scikit-learn` |
 | [Django Sentiment Analysis](https://github.com/SWAPI03/django-sentiment-analysis) | Sentiment classifier served through a Django web app | `Django` `NLTK` |
-| [Pet Breed Classifier](https://github.com/SWAPI03/pytorch-image-classifier) *(in progress)* | ResNet transfer learning on 37 cat and dog breeds | `PyTorch` `torchvision` |
-| [MLOps with DVC](https://github.com/SWAPI03/ML-OPS-DVC) | Versioned data and reproducible ML pipelines | `DVC` `Git` |
 
 </details>
 
 <img src="assets/titles/03-achievements.svg" width="100%" alt="Achievements" />
 
-<a href="https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/leaderboard"><img src="assets/kaggle-bronze.svg" width="100%" alt="Kaggle competition bronze medal: Biohub Cell Tracking During Development, 287th of 3,947 teams, top 8%" /></a>
+<a href="https://www.kaggle.com/swapiy"><img src="assets/kaggle-medals.svg" width="100%" alt="Kaggle Competitions Expert. Silver medal: RSNA Knee Abnormality Detection, 237th of 6,300 teams, top 4%. Bronze medal: Biohub Cell Tracking During Development, 287th of 3,947 teams, top 8%." /></a>
 
-- **Kaggle Competition Bronze Medal**: Biohub Cell Tracking, 287th of 3,947 teams (top 8%)
+- **Kaggle Competitions Expert**: silver in [RSNA Knee Abnormality Detection](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection), 237th of 6,300 teams (top 4%), and bronze in [Biohub Cell Tracking](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development), 287th of 3,947 teams (top 8%)
+- **9 merged pull requests** across 7 open-source projects, including crewAI, Arize Phoenix and redis-py
 - **NPTEL Business Intelligence & Analytics**: Elite + Top 2%, scored **97%**
 - **NPTEL Introduction to Information Retrieval**: Elite + Top 2%, scored **93%**
 - **250+ LeetCode problems** solved, 100+ of them medium or hard
-- **Merged contributions** to crewAI (59k★) and Composio (30k★)
 
 <img src="assets/titles/04-open-source.svg" width="100%" alt="Open source" />
 
-I fix bugs in the AI tooling I use. Recent work in crewAI, LiteLLM, Composio and redis-py:
+I fix bugs in the AI tooling I use. I work on Windows, so many of my fixes are Windows and UTF-8 crashes that Linux CI never sees. Merged so far:
 
 | Project | Pull request | Status |
 |---|---|---|
 | <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Raise `ValueError` instead of a bare `raise` in `get_uploader`](https://github.com/crewAIInc/crewAI/pull/7283) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/7283?style=flat-square&label=%237283) |
+| <img src="https://github.com/redis.png?size=40" width="18" /> **redis-py** | [Fix `JSON.set_path` key derivation to strip only the file extension](https://github.com/redis/redis-py/pull/4251) | ![](https://img.shields.io/github/pulls/detail/state/redis/redis-py/4251?style=flat-square&label=%234251) |
+| <img src="https://github.com/Arize-ai.png?size=40" width="18" /> **Arize Phoenix** | [Write WASM sandbox code as UTF-8 on Windows](https://github.com/Arize-ai/phoenix/pull/18405) | ![](https://img.shields.io/github/pulls/detail/state/Arize-ai/phoenix/18405?style=flat-square&label=%2318405) |
+| <img src="https://github.com/Arize-ai.png?size=40" width="18" /> **Arize Phoenix** | [Make `Service.stop_any` work on Windows](https://github.com/Arize-ai/phoenix/pull/18294) | ![](https://img.shields.io/github/pulls/detail/state/Arize-ai/phoenix/18294?style=flat-square&label=%2318294) |
+| <img src="https://github.com/MervinPraison.png?size=40" width="18" /> **PraisonAI** | [Use timezone-aware UTC timestamps in the learn store](https://github.com/MervinPraison/PraisonAI/pull/5988) | ![](https://img.shields.io/github/pulls/detail/state/MervinPraison/PraisonAI/5988?style=flat-square&label=%235988) |
+| <img src="https://github.com/MervinPraison.png?size=40" width="18" /> **PraisonAI** | [Write saved context-agent artifacts as UTF-8](https://github.com/MervinPraison/PraisonAI/pull/5989) | ![](https://img.shields.io/github/pulls/detail/state/MervinPraison/PraisonAI/5989?style=flat-square&label=%235989) |
 | <img src="https://github.com/ComposioHQ.png?size=40" width="18" /> **Composio** | [Fix `.jpg` resolving to non-standard `image/jpg`](https://github.com/ComposioHQ/composio/pull/4333) | ![](https://img.shields.io/github/pulls/detail/state/ComposioHQ/composio/4333?style=flat-square&label=%234333) |
 | <img src="https://github.com/open-craft.png?size=40" width="18" /> **xblock-ai-evaluation** | [Fix `language` field using `Scope=` instead of `scope=`](https://github.com/open-craft/xblock-ai-evaluation/pull/69) | ![](https://img.shields.io/github/pulls/detail/state/open-craft/xblock-ai-evaluation/69?style=flat-square&label=%2369) |
-| <img src="https://github.com/BerriAI.png?size=40" width="18" /> **LiteLLM** | [Label `.webm` as `audio/webm` in audio transcription](https://github.com/BerriAI/litellm/pull/39707) | ![](https://img.shields.io/github/pulls/detail/state/BerriAI/litellm/39707?style=flat-square&label=%2339707) |
-| <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Make orphaned-shard cleanup work on Windows](https://github.com/crewAIInc/crewAI/pull/7690) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/7690?style=flat-square&label=%237690) |
+| <img src="https://github.com/rajudandigam.png?size=40" width="18" /> **agent-inspect** | [Docs: add key drift, key reuse and missing-join evidence cases](https://github.com/rajudandigam/agent-inspect/pull/579) | ![](https://img.shields.io/github/pulls/detail/state/rajudandigam/agent-inspect/579?style=flat-square&label=%23579) |
+
+<details>
+<summary><b>In review (10 open)</b></summary>
+<br />
+
+| Project | Pull request | Status |
+|---|---|---|
+| <img src="https://github.com/Arize-ai.png?size=40" width="18" /> **Arize Phoenix** | [Stop experiment status output from crashing on Windows](https://github.com/Arize-ai/phoenix/pull/18412) | ![](https://img.shields.io/github/pulls/detail/state/Arize-ai/phoenix/18412?style=flat-square&label=%2318412) |
+| <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Keep non-ASCII search results readable in saved files](https://github.com/crewAIInc/crewAI/pull/8055) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/8055?style=flat-square&label=%238055) |
 | <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Persist evaluation results as UTF-8](https://github.com/crewAIInc/crewAI/pull/7761) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/7761?style=flat-square&label=%237761) |
-| <img src="https://github.com/redis.png?size=40" width="18" /> **redis-py** | [Fix `JSON.set_path` key derivation to strip only the extension](https://github.com/redis/redis-py/pull/4251) | ![](https://img.shields.io/github/pulls/detail/state/redis/redis-py/4251?style=flat-square&label=%234251) |
+| <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Make orphaned-shard cleanup work on Windows](https://github.com/crewAIInc/crewAI/pull/7690) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/7690?style=flat-square&label=%237690) |
+| <img src="https://github.com/BerriAI.png?size=40" width="18" /> **LiteLLM** | [Save and load chat conversations as UTF-8](https://github.com/BerriAI/litellm/pull/46625) | ![](https://img.shields.io/github/pulls/detail/state/BerriAI/litellm/46625?style=flat-square&label=%2346625) |
+| <img src="https://github.com/BerriAI.png?size=40" width="18" /> **LiteLLM** | [Skip symlink tests on Windows, where creating symlinks needs elevation](https://github.com/BerriAI/litellm/pull/40264) | ![](https://img.shields.io/github/pulls/detail/state/BerriAI/litellm/40264?style=flat-square&label=%2340264) |
+| <img src="https://github.com/BerriAI.png?size=40" width="18" /> **LiteLLM** | [Label `.webm` as `audio/webm` in audio transcription](https://github.com/BerriAI/litellm/pull/39707) | ![](https://img.shields.io/github/pulls/detail/state/BerriAI/litellm/39707?style=flat-square&label=%2339707) |
+| <img src="https://github.com/ComposioHQ.png?size=40" width="18" /> **Composio** | [Ship the LICENSE in Python sdists and wheels](https://github.com/ComposioHQ/composio/pull/4943) | ![](https://img.shields.io/github/pulls/detail/state/ComposioHQ/composio/4943?style=flat-square&label=%234943) |
+| <img src="https://github.com/ComposioHQ.png?size=40" width="18" /> **Composio** | [Declare the TypeScript packages as MIT to match the LICENSE](https://github.com/ComposioHQ/composio/pull/4942) | ![](https://img.shields.io/github/pulls/detail/state/ComposioHQ/composio/4942?style=flat-square&label=%234942) |
+| <img src="https://github.com/ComposioHQ.png?size=40" width="18" /> **Composio** | [Declare the MIT license classifier to match the LICENSE file](https://github.com/ComposioHQ/composio/pull/4340) | ![](https://img.shields.io/github/pulls/detail/state/ComposioHQ/composio/4340?style=flat-square&label=%234340) |
+
+</details>
 
 <sub>[See all my pull requests →](https://github.com/search?q=author%3ASWAPI03+is%3Apr+-user%3ASWAPI03&type=pullrequests)</sub>
 
 <img src="assets/titles/05-experience.svg" width="100%" alt="Experience" />
 
-**Machine Learning Intern · FlyRank AI** &nbsp;`Jul 2026 - Sep 2026`<br />
-Applied Search Intelligence: used ML to study how pages rank and get discovered on Google, working with FlyRank's anonymized search data (up to ~79M rows, queried through DuckDB). [Work repo](https://github.com/SWAPI03/flyrank-ai-internship)
+**Machine Learning Intern · FlyRank AI** &nbsp;`Jul 2026 - Aug 2026`<br />
+Applied Search Intelligence on FlyRank's anonymized search data (up to ~79M rows, queried through DuckDB). Built an expected-CTR model to score ranking opportunities. A client-holdout split showed it was memorizing clients (R² 0.14 on a random split, about 0 on held-out clients), so I shipped the transparent baseline rule and dropped a leaky feature. [Work repo](https://github.com/SWAPI03/flyrank-ai-internship)
 
-**Data Science Intern · DecodeLabs** &nbsp;`Jun 2026 - Jul 2026`<br />
-Built end-to-end ML pipelines covering EDA, feature engineering, SMOTE, PCA and K-Means, plus a fraud detection pipeline with ROC-AUC based model selection. [Task 1](https://github.com/SWAPI03/DecodeLabs_Intern_TASK1) · [Task 2](https://github.com/SWAPI03/DecodeLabs_Intern_TASK2)
+**Data Science Virtual Intern · DecodeLabs** &nbsp;`Jun 2026 - Jul 2026`<br />
+Virtual internship program: built end-to-end ML pipelines covering EDA, feature engineering, SMOTE, PCA and K-Means, plus a fraud detection pipeline with ROC-AUC based model selection. [Task 1](https://github.com/SWAPI03/DecodeLabs_Intern_TASK1) · [Task 2](https://github.com/SWAPI03/DecodeLabs_Intern_TASK2)
 
 <img src="assets/titles/06-toolkit.svg" width="100%" alt="Toolkit" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,java,pytorch,sklearn,django,mysql,sqlite,redis,html,css,git,githubactions,vscode&perline=15" alt="Python, C++, C, Java, PyTorch, scikit-learn, Django, MySQL, SQLite, Redis, HTML, CSS, Git, GitHub Actions, VS Code" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,java,tensorflow,sklearn,django,mysql,sqlite,redis,html,css,git,githubactions,vscode&perline=15" alt="Python, C++, C, Java, TensorFlow, scikit-learn, Django, MySQL, SQLite, Redis, HTML, CSS, Git, GitHub Actions, VS Code" />
 </p>
 
 | Area | Tools |
 |---|---|
-| **ML / DL** | ![PyTorch](https://img.shields.io/badge/PyTorch-121212?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![scikit-learn](https://img.shields.io/badge/scikit--learn-121212?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![XGBoost](https://img.shields.io/badge/XGBoost-121212?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-121212?style=flat-square) ![Grad-CAM](https://img.shields.io/badge/Grad--CAM-121212?style=flat-square) |
+| **ML / DL** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-121212?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![Keras](https://img.shields.io/badge/Keras-121212?style=flat-square&logo=keras&logoColor=D00000) ![scikit-learn](https://img.shields.io/badge/scikit--learn-121212?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![XGBoost](https://img.shields.io/badge/XGBoost-121212?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-121212?style=flat-square) |
 | **LLMs** | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-121212?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-121212?style=flat-square&logo=huggingface&logoColor=FFD21E) ![crewAI](https://img.shields.io/badge/crewAI-121212?style=flat-square) ![LiteLLM](https://img.shields.io/badge/LiteLLM-121212?style=flat-square) |
 | **Data** | ![Pandas](https://img.shields.io/badge/Pandas-121212?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-121212?style=flat-square&logo=numpy&logoColor=4DABCF) ![DuckDB](https://img.shields.io/badge/DuckDB-121212?style=flat-square&logo=duckdb&logoColor=FFF000) ![NetworkX](https://img.shields.io/badge/NetworkX-121212?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-121212?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-121212?style=flat-square) |
-| **Ship it** | ![Streamlit](https://img.shields.io/badge/Streamlit-121212?style=flat-square&logo=streamlit&logoColor=FF4B4B) ![Django](https://img.shields.io/badge/Django-121212?style=flat-square&logo=django&logoColor=44B78B) ![DVC](https://img.shields.io/badge/DVC-121212?style=flat-square&logo=dvc&logoColor=13ADC7) ![Jupyter](https://img.shields.io/badge/Jupyter-121212?style=flat-square&logo=jupyter&logoColor=F37626) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-121212?style=flat-square&logo=githubactions&logoColor=2088FF) |
+| **Ship it** | ![Streamlit](https://img.shields.io/badge/Streamlit-121212?style=flat-square&logo=streamlit&logoColor=FF4B4B) ![Django](https://img.shields.io/badge/Django-121212?style=flat-square&logo=django&logoColor=44B78B) ![DVC](https://img.shields.io/badge/DVC-121212?style=flat-square&logo=dvc&logoColor=13ADC7) ![Jupyter](https://img.shields.io/badge/Jupyter-121212?style=flat-square&logo=jupyter&logoColor=F37626) ![pytest](https://img.shields.io/badge/pytest-121212?style=flat-square&logo=pytest&logoColor=0A9EDC) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-121212?style=flat-square&logo=githubactions&logoColor=2088FF) |
 
 <img src="assets/titles/07-stats.svg" width="100%" alt="Stats" />
 

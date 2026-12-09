@@ -328,7 +328,8 @@ def header():
                  "@keyframes slam{from{transform:scale(1.8);opacity:0}}")
 
     # scrolling ticker on a black band
-    seq = "B.TECH CSE (AI & DS)  •  KAGGLE BRONZE MEDALIST  •  MERGED PRS IN CREWAI + COMPOSIO  •  EX-ML INTERN @ FLYRANK  •  OPEN TO SWE / ML INTERNSHIPS  •  "
+    seq = ("B.TECH CSE (AI & DS)  •  KAGGLE COMPETITIONS EXPERT  •  9 MERGED OPEN-SOURCE PRS  •  "
+           "EX-ML INTERN @ FLYRANK  •  OPEN TO ML INTERNSHIPS + FULL-TIME ROLES  •  ")
     sw = tw("mono", seq, 14, 2)
     reps = math.ceil((W + sw) / sw) + 1
     band_y = H - 64
@@ -347,7 +348,7 @@ def header():
 
 def featured():
     W, H, M, G = 1000, 1180, 20, 9
-    s = Svg(W, H, "Featured projects: CVE Copilot, Chest X-Ray Pneumonia Detection, Reliability-Aware AutoML, Telco Churn Prediction")
+    s = Svg(W, H, "Featured projects: CVE Copilot, MIRAGE family-disjoint malware benchmark, Reliability-Aware AutoML, Telco Churn Prediction")
     rng = random.Random(11)
     paper(s, W, H)
 
@@ -396,45 +397,76 @@ def featured():
     s.add(s.text(500, 336, "only 0.07 INR per CVE", "hand", 21, RED, attrs=' transform="rotate(-4 500 336)"'))
     border("A")
 
-    # B: Chest X-Ray (an X-ray film with a Grad-CAM hot spot)
+    # B: MIRAGE (a malware sample drawn as a grayscale byte image, from a family never seen in training)
     fx, fy, fw, fh = 346, 440, 186, 292
-    s.defs.append(f'<radialGradient id="lung" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#3a3a3a"/>'
-                  f'<stop offset="1" stop-color="#0b0b0b"/></radialGradient>')
-    ribs = []
-    mid = fx + fw / 2
-    for i in range(7):
-        y = fy + 70 + i * 29
-        spread = 56 + i * 4
-        for sgn in (-1, 1):
-            ribs.append(f'<path d="M{mid + sgn * 8},{y} C{mid + sgn * spread * .55},{y - 20} {mid + sgn * spread},{y - 4} '
-                        f'{mid + sgn * (spread - 6)},{y + 26}"/>')
-    vert = "".join(f'<rect x="{mid - 7}" y="{fy + 34 + i * 17}" width="14" height="13" rx="3"/>' for i in range(14))
+    cell = 7
+    cols, rows = int(fw // cell), int(fh // cell)
+    brng = random.Random(23)
+    levels = ["#0b0b0b", "#262626", "#3f3f3f", "#5c5c5c", "#7d7d7d", "#a3a3a3", "#cfcfcf"]
+    # file sections top to bottom: header, code (high entropy), data (repeating), zero padding, resources
+    sections = [(3, "head"), (17, "code"), (8, "data"), (4, "pad"), (rows, "rsrc")]
+    pix, r = [], 0
+    for end, kind in sections:
+        while r < min(end, rows):
+            row = []
+            for c in range(cols):
+                if kind == "head":
+                    v = 6 if (c in (0, 1) and r == 0) else (brng.choice([0, 0, 0, 1, 4]) if c < cols * .6 else 0)
+                elif kind == "code":
+                    v = min(6, max(0, int(brng.gauss(3.2, 1.6))))
+                elif kind == "data":
+                    v = [1, 5, 2, 6, 1, 3][(c + 2 * r) % 6] if brng.random() > .12 else brng.randint(0, 6)
+                elif kind == "pad":
+                    v = 0 if brng.random() > .04 else 2
+                else:
+                    v = max(0, min(6, 2 + round(2 * math.sin(c / 3 + r / 2)) + brng.choice([-1, 0, 0, 1])))
+                row.append(v)
+            pix.append(row)
+            r += 1
+    rects = []
+    for r, row in enumerate(pix):   # merge equal neighbours into runs to keep the file small
+        c = 0
+        while c < cols:
+            run = 1
+            while c + run < cols and row[c + run] == row[c]:
+                run += 1
+            rects.append(f'<rect x="{fx + c * cell}" y="{fy + r * cell}" width="{run * cell}" height="{cell}" fill="{levels[row[c]]}"/>')
+            c += run
+    img_h = rows * cell
     s.add(f'<g clip-path="url(#pB)"><g transform="rotate(2.5 {fx + fw / 2} {fy + fh / 2})">'
-          f'<rect x="{fx}" y="{fy}" width="{fw}" height="{fh}" fill="url(#lung)" stroke="{INK}" stroke-width="4"/>'
-          f'<g fill="none" stroke="{PAPER}" stroke-width="4.5" stroke-linecap="round" opacity=".85">{"".join(ribs)}'
-          f'<path d="M{mid - 6},{fy + 52} Q{mid - 50},{fy + 38} {fx + 18},{fy + 50}"/>'
-          f'<path d="M{mid + 6},{fy + 52} Q{mid + 50},{fy + 38} {fx + fw - 18},{fy + 50}"/></g>'
-          f'<g fill="{PAPER}" opacity=".8">{vert}</g>'
-          + halftone(fx + 52, fy + 206, 50, 7, 3.4, RED) + halftone(fx + 52, fy + 208, 22, 6, 2.2, "#ffb347")
-          + f'<path d="M{fx + 40},{fy + 168} L{fx + 26},{fy + 140} L{fx + 14},{fy + 140}" fill="none" stroke="{PAPER}" stroke-width="1.5"/>'
-          + s.text(fx + 12, fy + 133, "GRAD-CAM", "mono", 10, PAPER, ls=1)
-          + s.text(fx + 12, fy + 30, "R", "display", 24, PAPER)
-          + s.text(fx + 12, fy + fh - 12, "AUC 0.94", "mono", 11, PAPER, ls=1)
-          + s.text(fx + fw - 12, fy + fh - 12, "ACC 84.6%", "mono", 11, PAPER, "end", ls=1)
+          f'<rect x="{fx}" y="{fy}" width="{cols * cell}" height="{img_h}" fill="{INK}"/>' + "".join(rects)
+          + f'<rect x="{fx}" y="{fy}" width="{cols * cell}" height="22" fill="{INK}" opacity=".88"/>'
+          + s.text(fx + 8, fy + 11 + cap("mono", 10) / 2, "1 BYTE = 1 PIXEL", "mono", 10, PAPER, ls=1)
+          + f'<rect x="{fx + 10}" y="{fy + 7 * cell}" width="{cols * cell - 20}" height="{12 * cell}" fill="none" '
+            f'stroke="{RED}" stroke-width="3" stroke-dasharray="7 5"/>'
+          + s.tag(fx + 10, fy + 7 * cell - 25, "FAMILY: UNSEEN", 10, PAPER, RED, ls=1)[0]
+          + f'<rect x="{fx}" y="{fy + img_h - 22}" width="{cols * cell}" height="22" fill="{INK}" opacity=".88"/>'
+          + s.text(fx + 8, fy + img_h - 11 + cap("mono", 10) / 2, "MALIMG", "mono", 10, PAPER, ls=1)
+          + s.text(fx + cols * cell - 8, fy + img_h - 11 + cap("mono", 10) / 2, "F1 0.13", "mono", 10, PAPER, "end", ls=1)
+          + f'<rect x="{fx}" y="{fy}" width="{cols * cell}" height="{img_h}" fill="none" stroke="{INK}" stroke-width="4"/>'
           + "</g></g>")
-    t, _ = s.tag(48, 432, "CH.02  /  VISION")
-    tsize = 60
-    while tw("display", "CHEST X-RAY", tsize, 1) > fx - 46 - 18:
+    s.add(s.text(fx - 22, fy + img_h + 36, "the 99% was a mirage", "hand", 17, RED,
+                 attrs=f' transform="rotate(-3 {fx - 22} {fy + img_h + 36})"'))
+    t, _ = s.tag(48, 432, "CH.02  /  SECURITY ML")
+    tsize = 64
+    while tw("display", "MIRAGE", tsize, 2) > fx - 46 - 18:
         tsize -= 1
     ty = 432 + 27 + 14 + cap("display", tsize)
-    s.add(t, s.text(46, ty, "CHEST X-RAY", "display", tsize, INK, ls=1))
-    s.add(s.text(48, ty + 26, "PNEUMONIA DETECTION", "mono", 13, GREY, ls=2))
-    p, n = s.paragraph(48, ty + 56, "DenseNet121 in TensorFlow/Keras flags pneumonia, with Grad-CAM showing where it looks.",
-                       17, fx - 48 - 22, 22)
+    s.add(t, s.text(46, ty, "MIRAGE", "display", tsize, INK, ls=2))
+    s.add(s.text(48, ty + 26, "FAMILY-DISJOINT BENCHMARK", "mono", 13, GREY, ls=2))
+    p, n = s.paragraph(48, ty + 56, "Turns malware bytes into grayscale images, then tests Keras CNNs on "
+                                    "families never seen in training.", 17, fx - 48 - 22, 22)
     chips_top = ty + 56 + (n - 1) * 22 + 16
-    s.add(p, s.chips(48, chips_top, ["TENSORFLOW", "DENSENET121"]))
-    s.add(s.sfx(50, chips_top + 26 + 10 + cap("display", 70), "99.7%", 70, rot=-4))
-    t, _ = s.tag(52, chips_top + 26 + 10 + cap("display", 70) + 10, "PNEUMONIA RECALL", 11)
+    s.add(p, s.chips(48, chips_top, ["TENSORFLOW", "KERAS", "RESNET50"]))
+    base = chips_top + 26 + 10 + cap("display", 70)
+    old_w = tw("display", "0.99", 44, 1)
+    s.add(s.text(50, base, "0.99", "display", 44, GREY, ls=1),
+          f'<path d="M46,{base - 8} L{50 + old_w + 4:.1f},{base - 26}" stroke="{RED}" stroke-width="6" stroke-linecap="round" filter="url(#rough)"/>')
+    ax0, ax1 = 50 + old_w + 12, 50 + old_w + 52
+    s.add(f'<g fill="{INK}" filter="url(#brush)"><polygon points="{pts([(ax0, base - 20), (ax1 - 16, base - 22), (ax1 - 16, base - 30), (ax1, base - 17), (ax1 - 16, base - 4), (ax1 - 16, base - 12), (ax0, base - 14)])}"/></g>',
+          s.sfx(ax1 + 10, base, "0.13", 70, rot=-4))
+    t, _ = s.tag(52, base + 10, "MACRO-F1 ON UNSEEN FAMILIES", 11)
+    assert base + 10 + 25 <= g3(52) - G - 8, "MIRAGE panel text runs into the gutter"
     s.add(t)
     border("B")
 
@@ -505,49 +537,77 @@ def featured():
     s.save("featured.svg")
 
 
-# ---------------------------------------------------------------- kaggle medal panel
+# ---------------------------------------------------------------- kaggle medals panel
 
-def medal():
-    W, H = 1000, 270
-    s = Svg(W, H, "Kaggle competition bronze medal: Biohub Cell Tracking During Development, 287th of 3,947 teams, top 8%")
+MEDALS = [
+    # metal, halftone shade, number shadow, tag, title lines, meta line, burst, rank
+    ("#a9abaf", "#55585d", "#8a8d93", "KAGGLE  /  COMPETITION SILVER MEDAL",
+     ["RSNA: KNEE ABNORMALITY", "DETECTION"], "KNEE MRI + REPORTS  /  $77,000 PRIZE POOL  /  OCT 2026",
+     "TOP 4%", "237TH OF 6,300 TEAMS"),
+    (BRONZE, "#6e3c12", BRONZE, "KAGGLE  /  COMPETITION BRONZE MEDAL",
+     ["BIOHUB: CELL TRACKING", "DURING DEVELOPMENT"], "RESEARCH COMPETITION  /  $60,000 PRIZE POOL  /  SEP 2026",
+     "TOP 8%", "287TH OF 3,947 TEAMS"),
+]
+
+
+def medals():
+    W, HEAD, ROW = 1000, 54, 226
+    H = 10 + HEAD + ROW * len(MEDALS) + 10
+    s = Svg(W, H, "Kaggle Competitions Expert. Silver medal: RSNA Knee Abnormality Detection, 237th of 6,300 teams, top 4%. "
+                  "Bronze medal: Biohub Cell Tracking During Development, 287th of 3,947 teams, top 8%.")
     rng = random.Random(5)
     paper(s, W, H)
-    mx, my = 140, 148
-    s.defs.append(f'<clipPath id="k"><rect x="10" y="10" width="{W - 20}" height="{H - 20}"/></clipPath>'
-                  f'<clipPath id="disc"><circle cx="{mx}" cy="{my}" r="64"/></clipPath>'
-                  f'<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+    s.defs.append(f'<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
                   f'<rect width="7" height="7" fill="{PAPER}"/><rect width="3" height="7" fill="{INK}"/></pattern>'
                   f'<linearGradient id="kfg" x1="200" x2="262" y1="0" y2="0" gradientUnits="userSpaceOnUse">'
                   f'<stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
                   f'<mask id="kf"><rect width="{W}" height="{H}" fill="url(#kfg)"/></mask>')
-    s.add(f'<g clip-path="url(#k)"><g mask="url(#kf)">{focus_lines(mx, my, 92, 560, 96, rng)}</g>'
-          f'<polygon points="{pts([(96, 0), (128, 0), (150, 96), (118, 96)])}" fill="url(#hatch)" stroke="{INK}" stroke-width="3"/>'
-          f'<polygon points="{pts([(184, 0), (152, 0), (130, 96), (162, 96)])}" fill="{RED}" stroke="{INK}" stroke-width="3"/></g>')
-    s.add(f'<circle cx="{mx}" cy="{my}" r="64" fill="{BRONZE}"/>',
-          f'<g clip-path="url(#disc)">{halftone(mx + 40, my + 42, 80, 7, 3.6, "#6e3c12")}</g>',
-          f'<circle cx="{mx}" cy="{my}" r="64" fill="none" stroke="{INK}" stroke-width="5" filter="url(#rough)"/>',
-          f'<circle cx="{mx}" cy="{my}" r="49" fill="none" stroke="{INK}" stroke-width="2.5" stroke-dasharray="5 5"/>')
-    star = []
-    for i in range(10):
-        r = 28 if i % 2 == 0 else 12
-        a = math.radians(-90 + 36 * i)
-        star.append((mx + r * math.cos(a), my + r * math.sin(a)))
-    s.add(f'<polygon points="{pts(star)}" fill="{PAPER}" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>',
-          f'<path d="M{mx - 44},{my - 22} A50,50 0 0 1 {mx - 18},{my - 47}" fill="none" stroke="{PAPER}" stroke-width="5" stroke-linecap="round"/>')
 
-    t, _ = s.tag(270, 40, "KAGGLE  /  COMPETITION BRONZE MEDAL")
-    c = cap("display", 48)
-    s.add(t, s.text(268, 40 + 27 + 16 + c, "BIOHUB: CELL TRACKING", "display", 48, INK, ls=1),
-          s.text(268, 40 + 27 + 16 + 2 * c + 12, "DURING DEVELOPMENT", "display", 48, INK, ls=1),
-          s.text(270, 236, "RESEARCH COMPETITION  /  $60,000 PRIZE POOL  /  SEP 2026", "mono", 12, GREY, ls=1.5))
-    bx, by = 850, 122
-    s.add(f'<polygon points="{pts(burst(bx, by, 70, 100, 20, rng, rx=1.3))}" fill="{PAPER}" stroke="{INK}" '
-          f'stroke-width="4" stroke-linejoin="round" filter="url(#rough)"/>',
-          s.sfx(bx, by + cap("display", 76) / 2 - 4, "TOP 8%", 76, rot=-6, anchor="middle", shadow=BRONZE))
-    t, _ = s.tag(bx, 206, "287TH OF 3,947 TEAMS", 12, anchor="middle")
-    s.add(t, f'<rect x="10" y="10" width="{W - 20}" height="{H - 20}" fill="none" stroke="{INK}" stroke-width="5" filter="url(#rough)"/>')
+    # header band: the tier
+    s.add(f'<rect x="10" y="10" width="{W - 20}" height="{HEAD}" fill="{INK}"/>',
+          s.text(34, 10 + HEAD / 2 + cap("display", 30) / 2, "KAGGLE COMPETITIONS EXPERT", "display", 30, PAPER, ls=2),
+          s.text(W - 34, 10 + HEAD / 2 + cap("mono", 13) / 2, "1 SILVER  /  1 BRONZE  /  KAGGLE.COM/SWAPIY",
+                 "mono", 13, PAPER, "end", ls=1.5))
+
+    for i, (metal, shade, shadow, label, lines, meta, pct, rank) in enumerate(MEDALS):
+        oy = 10 + HEAD + i * ROW
+        mx, my = 140, oy + 122
+        s.defs.append(f'<clipPath id="k{i}"><rect x="10" y="{oy}" width="{W - 20}" height="{ROW}"/></clipPath>'
+                      f'<clipPath id="disc{i}"><circle cx="{mx}" cy="{my}" r="64"/></clipPath>')
+        s.add(f'<g clip-path="url(#k{i})"><g mask="url(#kf)">{focus_lines(mx, my, 92, 560, 96, rng)}</g>'
+              f'<polygon points="{pts([(96, oy - 10), (128, oy - 10), (150, oy + 70), (118, oy + 70)])}" fill="url(#hatch)" stroke="{INK}" stroke-width="3"/>'
+              f'<polygon points="{pts([(184, oy - 10), (152, oy - 10), (130, oy + 70), (162, oy + 70)])}" fill="{RED}" stroke="{INK}" stroke-width="3"/></g>')
+        s.add(f'<circle cx="{mx}" cy="{my}" r="64" fill="{metal}"/>',
+              f'<g clip-path="url(#disc{i})">{halftone(mx + 40, my + 42, 80, 7, 3.6, shade)}</g>',
+              f'<circle cx="{mx}" cy="{my}" r="64" fill="none" stroke="{INK}" stroke-width="5" filter="url(#rough)"/>',
+              f'<circle cx="{mx}" cy="{my}" r="49" fill="none" stroke="{INK}" stroke-width="2.5" stroke-dasharray="5 5"/>')
+        star = []
+        for k in range(10):
+            r = 28 if k % 2 == 0 else 12
+            a = math.radians(-90 + 36 * k)
+            star.append((mx + r * math.cos(a), my + r * math.sin(a)))
+        s.add(f'<polygon points="{pts(star)}" fill="{PAPER}" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>',
+              f'<path d="M{mx - 44},{my - 22} A50,50 0 0 1 {mx - 18},{my - 47}" fill="none" stroke="{PAPER}" stroke-width="5" stroke-linecap="round"/>')
+
+        t, _ = s.tag(270, oy + 22, label)
+        size = 48
+        while max(tw("display", ln, size, 1) for ln in lines) > 440:
+            size -= 1
+        c = cap("display", size)
+        s.add(t, *(s.text(268, oy + 22 + 27 + 16 + c + j * (c + 12), ln, "display", size, INK, ls=1) for j, ln in enumerate(lines)),
+              s.text(270, oy + ROW - 22, meta, "mono", 12, GREY, ls=1.5))
+        bx, by = 850, oy + 100
+        s.add(f'<polygon points="{pts(burst(bx, by, 70, 100, 20, rng, rx=1.3))}" fill="{PAPER}" stroke="{INK}" '
+              f'stroke-width="4" stroke-linejoin="round" filter="url(#rough)"/>',
+              s.sfx(bx, by + cap("display", 76) / 2 - 4, pct, 76, rot=-6, anchor="middle", shadow=shadow))
+        t, _ = s.tag(bx, oy + 182, rank, 12, anchor="middle")
+        s.add(t)
+        if i:
+            s.add(f'<line x1="10" y1="{oy}" x2="{W - 10}" y2="{oy}" stroke="{INK}" stroke-width="4" filter="url(#rough)"/>')
+
+    s.add(f'<rect x="10" y="10" width="{W - 20}" height="{H - 20}" fill="none" stroke="{INK}" stroke-width="5" filter="url(#rough)"/>')
     grain(s, W, H)
-    s.save("kaggle-bronze.svg")
+    s.save("kaggle-medals.svg")
 
 
 # ---------------------------------------------------------------- section titles (red tape)
@@ -615,7 +675,7 @@ def footer():
 if __name__ == "__main__":
     header()
     featured()
-    medal()
+    medals()
     for t in TITLES:
         title(*t)
     footer()
