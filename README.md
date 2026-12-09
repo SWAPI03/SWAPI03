@@ -2,12 +2,12 @@
 
 <img src="assets/header.svg" alt="Swapnil Yadav: ML Engineer, Data Scientist, AI Builder" width="100%" />
 
-<a href="https://github.com/SWAPI03"><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3000&pause=900&color=D6301F&center=true&vCenter=true&width=640&lines=Building+security+ML+and+LLM+tools;Kaggle+Competitions+Expert+(1+silver%2C+1+bronze);Ex-ML+Intern+%40+FlyRank+AI;9+merged+PRs+in+crewAI%2C+Phoenix%2C+redis-py+%2B+more;B.Tech+CSE+(AI+%26+DS)+%40+IIIT+Manipur;250%2B+LeetCode+problems+solved" alt="Typing intro" /></a>
+<a href="https://github.com/SWAPI03"><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3000&pause=900&color=D6301F&center=true&vCenter=true&width=640&lines=Building+security+ML+and+LLM+tools;Kaggle+Competitions+Expert+(1+silver%2C+1+bronze);Ex-ML+Intern+%40+FlyRank+AI;9+merged+PRs+in+crewAI%2C+Phoenix%2C+redis-py+%2B+more;B.Tech+CSE+(AI+%26+DS)+%40+IIIT+Manipur;300%2B+LeetCode+problems+solved" alt="Typing intro" /></a>
 
 <a href="https://www.linkedin.com/in/swapnil-yadav1"><img src="https://img.shields.io/badge/LinkedIn-121212?style=for-the-badge&logo=linkedin&logoColor=F2EDE3" alt="LinkedIn" /></a>
 <a href="mailto:swapnil300303@gmail.com"><img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=F2EDE3" alt="Email" /></a>
 <a href="https://www.kaggle.com/swapiy"><img src="https://img.shields.io/badge/Kaggle-Competitions_Expert-6F695F?style=for-the-badge&logo=kaggle&logoColor=F2EDE3&labelColor=121212" alt="Kaggle Competitions Expert" /></a>
-<a href="https://leetcode.com/u/Swpai30"><img src="https://img.shields.io/badge/LeetCode-250%2B_Solved-D6301F?style=for-the-badge&logo=leetcode&logoColor=F2EDE3&labelColor=121212" alt="LeetCode" /></a>
+<a href="https://leetcode.com/u/Swpai30"><img src="https://img.shields.io/badge/LeetCode-300%2B_Solved-D6301F?style=for-the-badge&logo=leetcode&logoColor=F2EDE3&labelColor=121212" alt="LeetCode" /></a>
 
 </div>
 
@@ -61,7 +61,7 @@ I care about whether a model learned the task or just memorized the data. In MIR
 - **9 merged pull requests** across 7 open-source projects, including crewAI, Arize Phoenix and redis-py
 - **NPTEL Business Intelligence & Analytics**: Elite + Top 2%, scored **97%**
 - **NPTEL Introduction to Information Retrieval**: Elite + Top 2%, scored **93%**
-- **250+ LeetCode problems** solved, 100+ of them medium or hard
+- **300+ LeetCode problems** solved, 170+ of them medium or hard
 
 <img src="assets/titles/04-open-source.svg" width="100%" alt="Open source" />
 
