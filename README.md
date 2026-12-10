@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" alt="Swapnil Yadav: ML Engineer, Data Scientist, AI Builder" width="100%" />
 
-<a href="https://github.com/SWAPI03"><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3000&pause=900&color=D6301F&center=true&vCenter=true&width=640&lines=Building+security+ML+and+LLM+tools;Kaggle+Competitions+Expert+(1+silver%2C+1+bronze);Ex-ML+Intern+%40+FlyRank+AI;9+merged+PRs+in+crewAI%2C+Phoenix%2C+redis-py+%2B+more;B.Tech+CSE+(AI+%26+DS)+%40+IIIT+Manipur;300%2B+LeetCode+problems+solved" alt="Typing intro" /></a>
+<a href="https://github.com/SWAPI03"><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3000&pause=900&color=D6301F&center=true&vCenter=true&width=640&lines=Building+security+ML+and+LLM+tools;Kaggle+Competitions+Expert+(1+silver%2C+1+bronze);Ex-ML+Intern+%40+FlyRank+AI;10+merged+PRs+in+crewAI%2C+Phoenix%2C+redis-py+%2B+more;B.Tech+CSE+(AI+%26+DS)+%40+IIIT+Manipur;300%2B+LeetCode+problems+solved" alt="Typing intro" /></a>
 
 <a href="https://www.linkedin.com/in/swapnil-yadav1"><img src="https://img.shields.io/badge/LinkedIn-121212?style=for-the-badge&logo=linkedin&logoColor=F2EDE3" alt="LinkedIn" /></a>
 <a href="mailto:swapnil300303@gmail.com"><img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=F2EDE3" alt="Email" /></a>
@@ -58,7 +58,7 @@ I care about whether a model learned the task or just memorized the data. In MIR
 <a href="https://www.kaggle.com/swapiy"><img src="assets/kaggle-medals.svg" width="100%" alt="Kaggle Competitions Expert. Silver medal: RSNA Knee Abnormality Detection, 237th of 6,300 teams, top 4%. Bronze medal: Biohub Cell Tracking During Development, 287th of 3,947 teams, top 8%." /></a>
 
 - **Kaggle Competitions Expert**: silver in [RSNA Knee Abnormality Detection](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection), 237th of 6,300 teams (top 4%), and bronze in [Biohub Cell Tracking](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development), 287th of 3,947 teams (top 8%)
-- **9 merged pull requests** across 7 open-source projects, including crewAI, Arize Phoenix and redis-py
+- **10 merged pull requests** across 7 open-source projects, including crewAI, Arize Phoenix and redis-py
 - **NPTEL Business Intelligence & Analytics**: Elite + Top 2%, scored **97%**
 - **NPTEL Introduction to Information Retrieval**: Elite + Top 2%, scored **93%**
 - **300+ LeetCode problems** solved, 170+ of them medium or hard
@@ -72,6 +72,7 @@ I fix bugs in the AI tooling I use. I work on Windows, so many of my fixes are W
 | <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Raise `ValueError` instead of a bare `raise` in `get_uploader`](https://github.com/crewAIInc/crewAI/pull/7283) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/7283?style=flat-square&label=%237283) |
 | <img src="https://github.com/redis.png?size=40" width="18" /> **redis-py** | [Fix `JSON.set_path` key derivation to strip only the file extension](https://github.com/redis/redis-py/pull/4251) | ![](https://img.shields.io/github/pulls/detail/state/redis/redis-py/4251?style=flat-square&label=%234251) |
 | <img src="https://github.com/Arize-ai.png?size=40" width="18" /> **Arize Phoenix** | [Write WASM sandbox code as UTF-8 on Windows](https://github.com/Arize-ai/phoenix/pull/18405) | ![](https://img.shields.io/github/pulls/detail/state/Arize-ai/phoenix/18405?style=flat-square&label=%2318405) |
+| <img src="https://github.com/Arize-ai.png?size=40" width="18" /> **Arize Phoenix** | [Stop experiment status output from crashing on Windows](https://github.com/Arize-ai/phoenix/pull/18412) | ![](https://img.shields.io/github/pulls/detail/state/Arize-ai/phoenix/18412?style=flat-square&label=%2318412) |
 | <img src="https://github.com/Arize-ai.png?size=40" width="18" /> **Arize Phoenix** | [Make `Service.stop_any` work on Windows](https://github.com/Arize-ai/phoenix/pull/18294) | ![](https://img.shields.io/github/pulls/detail/state/Arize-ai/phoenix/18294?style=flat-square&label=%2318294) |
 | <img src="https://github.com/MervinPraison.png?size=40" width="18" /> **PraisonAI** | [Use timezone-aware UTC timestamps in the learn store](https://github.com/MervinPraison/PraisonAI/pull/5988) | ![](https://img.shields.io/github/pulls/detail/state/MervinPraison/PraisonAI/5988?style=flat-square&label=%235988) |
 | <img src="https://github.com/MervinPraison.png?size=40" width="18" /> **PraisonAI** | [Write saved context-agent artifacts as UTF-8](https://github.com/MervinPraison/PraisonAI/pull/5989) | ![](https://img.shields.io/github/pulls/detail/state/MervinPraison/PraisonAI/5989?style=flat-square&label=%235989) |
@@ -80,12 +81,11 @@ I fix bugs in the AI tooling I use. I work on Windows, so many of my fixes are W
 | <img src="https://github.com/rajudandigam.png?size=40" width="18" /> **agent-inspect** | [Docs: add key drift, key reuse and missing-join evidence cases](https://github.com/rajudandigam/agent-inspect/pull/579) | ![](https://img.shields.io/github/pulls/detail/state/rajudandigam/agent-inspect/579?style=flat-square&label=%23579) |
 
 <details>
-<summary><b>In review (10 open)</b></summary>
+<summary><b>In review (9 open)</b></summary>
 <br />
 
 | Project | Pull request | Status |
 |---|---|---|
-| <img src="https://github.com/Arize-ai.png?size=40" width="18" /> **Arize Phoenix** | [Stop experiment status output from crashing on Windows](https://github.com/Arize-ai/phoenix/pull/18412) | ![](https://img.shields.io/github/pulls/detail/state/Arize-ai/phoenix/18412?style=flat-square&label=%2318412) |
 | <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Keep non-ASCII search results readable in saved files](https://github.com/crewAIInc/crewAI/pull/8055) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/8055?style=flat-square&label=%238055) |
 | <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Persist evaluation results as UTF-8](https://github.com/crewAIInc/crewAI/pull/7761) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/7761?style=flat-square&label=%237761) |
 | <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Make orphaned-shard cleanup work on Windows](https://github.com/crewAIInc/crewAI/pull/7690) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/7690?style=flat-square&label=%237690) |

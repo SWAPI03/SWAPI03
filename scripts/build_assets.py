@@ -328,7 +328,7 @@ def header():
                  "@keyframes slam{from{transform:scale(1.8);opacity:0}}")
 
     # scrolling ticker on a black band
-    seq = ("B.TECH CSE (AI & DS)  •  KAGGLE COMPETITIONS EXPERT  •  9 MERGED OPEN-SOURCE PRS  •  "
+    seq = ("B.TECH CSE (AI & DS)  •  KAGGLE COMPETITIONS EXPERT  •  10 MERGED OPEN-SOURCE PRS  •  "
            "EX-ML INTERN @ FLYRANK  •  OPEN TO ML INTERNSHIPS + FULL-TIME ROLES  •  ")
     sw = tw("mono", seq, 14, 2)
     reps = math.ceil((W + sw) / sw) + 1
