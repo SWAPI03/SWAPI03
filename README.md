@@ -31,7 +31,7 @@ I care about whether a model learned the task or just memorized the data. In MIR
 
 <img src="assets/titles/02-work.svg" width="100%" alt="Featured work" />
 
-<a href="https://github.com/SWAPI03?tab=repositories"><img src="assets/featured.svg" width="100%" alt="Featured projects. CH.01 CVE Copilot: LLM assistant for CVE triage, 100% within one severity level, about 0.07 INR per CVE. CH.02 MIRAGE: image-based malware classifiers in TensorFlow/Keras re-tested on malware families never seen in training; macro-F1 falls from 0.99 on a random split to 0.13 on unseen families. CH.03 Reliability-Aware AutoML: trust-weighted training tested on 60K+ rows across 4 datasets. CH.04 Telco Churn: 0.84 ROC-AUC, churn recall raised from 0.51 to 0.78." /></a>
+<a href="https://github.com/SWAPI03?tab=repositories"><img src="assets/featured.svg" width="100%" alt="Featured projects. CH.01 CVE Copilot: LLM assistant for CVE triage, 100% within one severity level, about 0.07 INR per CVE. CH.02 MIRAGE: image-based malware classifiers in TensorFlow/Keras re-tested on malware families never seen in training; macro-F1 falls from 0.99 on a random split to 0.13 on unseen families. CH.03 Reliability-Aware AutoML: trust-weighted training tested on 60K+ rows across 4 synthetic datasets. CH.04 Telco Churn: 0.84 ROC-AUC, churn recall raised from 0.51 to 0.78." /></a>
 
 <p align="center">
   <b>READ ▸</b>

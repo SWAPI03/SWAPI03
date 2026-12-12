@@ -504,7 +504,7 @@ def featured():
                                                          "a similarity graph, then trains on trust-weighted rows.", 16, 345, 21)
     s.add(p, s.chips(612, y + cap("display", 44) + 46 + (n - 1) * 21 + 16, ["XGBOOST", "NETWORKX", "SHAP"]))
     s.add(s.sfx(614, 760, "60K+", 70, rot=-5))
-    t, _ = s.tag(616, 768, "ROWS / 4 DATASETS", 11)
+    t, _ = s.tag(616, 768, "ROWS / 4 SYNTHETIC DATASETS", 10, ls=0.8)
     s.add(t)
     border("C")
 
