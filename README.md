@@ -18,7 +18,7 @@
 ```python
 class Swapnil:
     based_in  = "Lucknow, India"
-    studying  = "B.Tech CSE (AI & DS) @ IIIT Manipur, 2023-27, CGPA 8.31"
+    studying  = "B.Tech CSE (AI & DS) @ IIIT Manipur, 2023-27, CGPA 8.40"
     interned  = ["ML Intern @ FlyRank AI", "Data Science Virtual Intern @ DecodeLabs"]
     capstone  = "MIRAGE: do malware image classifiers survive unseen families?"
     building  = "CVE Copilot, an LLM assistant for vulnerability triage"
@@ -47,6 +47,7 @@ I care about whether a model learned the task or just memorized the data. In MIR
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Insurance Premium Predictor API](https://github.com/SWAPI03/insurance-premium-predictor) | scikit-learn model served as a REST API with `/predict` and `/health` routes, Pydantic validation and feature engineering, and a Streamlit frontend. Built following CampusX's FastAPI for ML course | `FastAPI` `Pydantic` `Uvicorn` `scikit-learn` `Streamlit` |
 | [Fake News Detection](https://github.com/SWAPI03/Fake_News_Detection_NLP) | TF-IDF + Linear SVM on 44K news articles, 99.6% accuracy | `scikit-learn` `NLTK` |
 | [Walmart Sales Forecasting](https://github.com/SWAPI03/WALMART-SALES-FORECASTING) | Weekly sales forecasts across stores and departments | `Pandas` `scikit-learn` |
 | [Django Sentiment Analysis](https://github.com/SWAPI03/django-sentiment-analysis) | Sentiment classifier served through a Django web app | `Django` `NLTK` |
@@ -111,7 +112,7 @@ Virtual internship program: built end-to-end ML pipelines covering EDA, feature 
 <img src="assets/titles/06-toolkit.svg" width="100%" alt="Toolkit" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,java,tensorflow,sklearn,django,mysql,sqlite,redis,html,css,git,githubactions,vscode&perline=15" alt="Python, C++, C, Java, TensorFlow, scikit-learn, Django, MySQL, SQLite, Redis, HTML, CSS, Git, GitHub Actions, VS Code" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,java,tensorflow,sklearn,fastapi,django,mysql,sqlite,redis,html,css,git,githubactions,vscode&perline=16" alt="Python, C++, C, Java, TensorFlow, scikit-learn, FastAPI, Django, MySQL, SQLite, Redis, HTML, CSS, Git, GitHub Actions, VS Code" />
 </p>
 
 | Area | Tools |
@@ -119,7 +120,7 @@ Virtual internship program: built end-to-end ML pipelines covering EDA, feature 
 | **ML / DL** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-121212?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![Keras](https://img.shields.io/badge/Keras-121212?style=flat-square&logo=keras&logoColor=D00000) ![scikit-learn](https://img.shields.io/badge/scikit--learn-121212?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![XGBoost](https://img.shields.io/badge/XGBoost-121212?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-121212?style=flat-square) |
 | **LLMs** | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-121212?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-121212?style=flat-square&logo=huggingface&logoColor=FFD21E) ![crewAI](https://img.shields.io/badge/crewAI-121212?style=flat-square) ![LiteLLM](https://img.shields.io/badge/LiteLLM-121212?style=flat-square) |
 | **Data** | ![Pandas](https://img.shields.io/badge/Pandas-121212?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-121212?style=flat-square&logo=numpy&logoColor=4DABCF) ![DuckDB](https://img.shields.io/badge/DuckDB-121212?style=flat-square&logo=duckdb&logoColor=FFF000) ![NetworkX](https://img.shields.io/badge/NetworkX-121212?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-121212?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-121212?style=flat-square) |
-| **Ship it** | ![Streamlit](https://img.shields.io/badge/Streamlit-121212?style=flat-square&logo=streamlit&logoColor=FF4B4B) ![Django](https://img.shields.io/badge/Django-121212?style=flat-square&logo=django&logoColor=44B78B) ![DVC](https://img.shields.io/badge/DVC-121212?style=flat-square&logo=dvc&logoColor=13ADC7) ![Jupyter](https://img.shields.io/badge/Jupyter-121212?style=flat-square&logo=jupyter&logoColor=F37626) ![pytest](https://img.shields.io/badge/pytest-121212?style=flat-square&logo=pytest&logoColor=0A9EDC) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-121212?style=flat-square&logo=githubactions&logoColor=2088FF) |
+| **Ship it** | ![FastAPI](https://img.shields.io/badge/FastAPI-121212?style=flat-square&logo=fastapi&logoColor=009688) ![Pydantic](https://img.shields.io/badge/Pydantic-121212?style=flat-square&logo=pydantic&logoColor=E92063) ![Uvicorn](https://img.shields.io/badge/Uvicorn-121212?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-121212?style=flat-square&logo=streamlit&logoColor=FF4B4B) ![Django](https://img.shields.io/badge/Django-121212?style=flat-square&logo=django&logoColor=44B78B) ![DVC](https://img.shields.io/badge/DVC-121212?style=flat-square&logo=dvc&logoColor=13ADC7) ![Jupyter](https://img.shields.io/badge/Jupyter-121212?style=flat-square&logo=jupyter&logoColor=F37626) ![pytest](https://img.shields.io/badge/pytest-121212?style=flat-square&logo=pytest&logoColor=0A9EDC) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-121212?style=flat-square&logo=githubactions&logoColor=2088FF) |
 
 <img src="assets/titles/07-stats.svg" width="100%" alt="Stats" />
 
