@@ -82,7 +82,7 @@ I fix bugs in the AI tooling I use. I work on Windows, so many of my fixes are W
 | <img src="https://github.com/rajudandigam.png?size=40" width="18" /> **agent-inspect** | [Docs: add key drift, key reuse and missing-join evidence cases](https://github.com/rajudandigam/agent-inspect/pull/579) | ![](https://img.shields.io/github/pulls/detail/state/rajudandigam/agent-inspect/579?style=flat-square&label=%23579) |
 
 <details>
-<summary><b>In review (9 open)</b></summary>
+<summary><b>In review (7 open)</b></summary>
 <br />
 
 | Project | Pull request | Status |
@@ -91,8 +91,6 @@ I fix bugs in the AI tooling I use. I work on Windows, so many of my fixes are W
 | <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Persist evaluation results as UTF-8](https://github.com/crewAIInc/crewAI/pull/7761) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/7761?style=flat-square&label=%237761) |
 | <img src="https://github.com/crewAIInc.png?size=40" width="18" /> **crewAI** | [Make orphaned-shard cleanup work on Windows](https://github.com/crewAIInc/crewAI/pull/7690) | ![](https://img.shields.io/github/pulls/detail/state/crewAIInc/crewAI/7690?style=flat-square&label=%237690) |
 | <img src="https://github.com/BerriAI.png?size=40" width="18" /> **LiteLLM** | [Save and load chat conversations as UTF-8](https://github.com/BerriAI/litellm/pull/46625) | ![](https://img.shields.io/github/pulls/detail/state/BerriAI/litellm/46625?style=flat-square&label=%2346625) |
-| <img src="https://github.com/BerriAI.png?size=40" width="18" /> **LiteLLM** | [Skip symlink tests on Windows, where creating symlinks needs elevation](https://github.com/BerriAI/litellm/pull/40264) | ![](https://img.shields.io/github/pulls/detail/state/BerriAI/litellm/40264?style=flat-square&label=%2340264) |
-| <img src="https://github.com/BerriAI.png?size=40" width="18" /> **LiteLLM** | [Label `.webm` as `audio/webm` in audio transcription](https://github.com/BerriAI/litellm/pull/39707) | ![](https://img.shields.io/github/pulls/detail/state/BerriAI/litellm/39707?style=flat-square&label=%2339707) |
 | <img src="https://github.com/ComposioHQ.png?size=40" width="18" /> **Composio** | [Ship the LICENSE in Python sdists and wheels](https://github.com/ComposioHQ/composio/pull/4943) | ![](https://img.shields.io/github/pulls/detail/state/ComposioHQ/composio/4943?style=flat-square&label=%234943) |
 | <img src="https://github.com/ComposioHQ.png?size=40" width="18" /> **Composio** | [Declare the TypeScript packages as MIT to match the LICENSE](https://github.com/ComposioHQ/composio/pull/4942) | ![](https://img.shields.io/github/pulls/detail/state/ComposioHQ/composio/4942?style=flat-square&label=%234942) |
 | <img src="https://github.com/ComposioHQ.png?size=40" width="18" /> **Composio** | [Declare the MIT license classifier to match the LICENSE file](https://github.com/ComposioHQ/composio/pull/4340) | ![](https://img.shields.io/github/pulls/detail/state/ComposioHQ/composio/4340?style=flat-square&label=%234340) |
