@@ -47,6 +47,7 @@ I care about whether a model learned the task or just memorized the data. In MIR
 
 | Project | What it does | Stack |
 |---|---|---|
+| [ACE-Step Music Eval](https://github.com/SWAPI03/acestep-music-eval) | Can open-source ACE-Step 1.5 match a commercial music generator? 1,103 takes on Modal, scored with Audiobox Aesthetics, CLAP, SongEval and Whisper, plus a blind listening test (6 to 3 with 1 tie so far, one listener, not yet significant) | `ACE-Step` `Modal` `CLAP` `Whisper` |
 | [Storyboard Agent](https://github.com/SWAPI03/magichour-storyboard) | One-line product brief to an LLM storyboard, rendered as Magic Hour images and a short clip, with a credit budget checked before any API call. Fixed the product changing between frames by putting one product description in every prompt | `Magic Hour API` `OpenAI API` `Pydantic` |
 | [Fit-to-clip Dubbing](https://github.com/SWAPI03/sync-lipsync-demo) | Dubs a talking-head clip into Hindi, Spanish and German. Each translation is rewritten until its measured speech length fits the clip, then lip-synced; cost estimates matched the API's within half a cent | `sync. API` `OpenAI API` `Pydantic` |
 | [Insurance Premium Predictor API](https://github.com/SWAPI03/insurance-premium-predictor) | scikit-learn model served as a REST API with `/predict` and `/health` routes, Pydantic validation and feature engineering, and a Streamlit frontend. Built following CampusX's FastAPI for ML course | `FastAPI` `Pydantic` `Uvicorn` `scikit-learn` `Streamlit` |
