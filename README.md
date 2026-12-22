@@ -65,7 +65,7 @@ I care about whether a model learned the task or just memorized the data. In MIR
 - **10 merged pull requests** across 7 open-source projects, including crewAI, Arize Phoenix and redis-py
 - **NPTEL Business Intelligence & Analytics**: Elite + Top 2%, scored **97%**
 - **NPTEL Introduction to Information Retrieval**: Elite + Top 2%, scored **93%**
-- **300+ LeetCode problems** solved, 170+ of them medium or hard
+- **300+ LeetCode problems** solved, 180+ of them medium or hard
 
 <img src="assets/titles/04-open-source.svg" width="100%" alt="Open source" />
 
