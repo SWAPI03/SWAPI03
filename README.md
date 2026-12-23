@@ -61,7 +61,7 @@ I care about whether a model learned the task or just memorized the data. In MIR
 
 <a href="https://www.kaggle.com/swapiy"><img src="assets/kaggle-medals.svg" width="100%" alt="Kaggle Competitions Expert. Silver medal: RSNA Knee Abnormality Detection, 237th of 6,300 teams, top 4%. Bronze medal: Biohub Cell Tracking During Development, 287th of 3,947 teams, top 8%." /></a>
 
-- **Kaggle Competitions Expert**: silver in [RSNA Knee Abnormality Detection](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection), 237th of 6,300 teams (top 4%), and bronze in [Biohub Cell Tracking](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development), 287th of 3,947 teams (top 8%)
+- **Kaggle Competitions Expert**: team silver in [RSNA Knee Abnormality Detection](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection), 237th of 6,300 teams (top 4%), and team bronze in [Biohub Cell Tracking](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development), 287th of 3,947 teams (top 8%)
 - **10 merged pull requests** across 7 open-source projects, including crewAI, Arize Phoenix and redis-py
 - **NPTEL Business Intelligence & Analytics**: Elite + Top 2%, scored **97%**
 - **NPTEL Introduction to Information Retrieval**: Elite + Top 2%, scored **93%**
