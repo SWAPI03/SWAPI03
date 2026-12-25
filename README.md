@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" alt="Swapnil Yadav: ML Engineer, Data Scientist, AI Builder" width="100%" />
 
-<a href="https://github.com/SWAPI03"><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3000&pause=900&color=D6301F&center=true&vCenter=true&width=640&lines=Building+security+ML+and+LLM+tools;Kaggle+Competitions+Expert+(1+silver%2C+1+bronze);Ex-ML+Intern+%40+FlyRank+AI;10+merged+PRs+in+crewAI%2C+Phoenix%2C+redis-py+%2B+more;B.Tech+CSE+(AI+%26+DS)+%40+IIIT+Manipur;300%2B+LeetCode+problems+solved" alt="Typing intro" /></a>
+<a href="https://github.com/SWAPI03"><img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3000&pause=900&color=D6301F&center=true&vCenter=true&width=640&lines=Building+security+ML+and+LLM+tools;Kaggle+Competitions+Expert+(1+silver%2C+1+bronze);Prototyping+Intern+%40+Magic+Hour;Ex-ML+Intern+%40+FlyRank+AI;10+merged+PRs+in+crewAI%2C+Phoenix%2C+redis-py+%2B+more;B.Tech+CSE+(AI+%26+DS)+%40+IIIT+Manipur;300%2B+LeetCode+problems+solved" alt="Typing intro" /></a>
 
 <a href="https://www.linkedin.com/in/swapnil-yadav1"><img src="https://img.shields.io/badge/LinkedIn-121212?style=for-the-badge&logo=linkedin&logoColor=F2EDE3" alt="LinkedIn" /></a>
 <a href="mailto:swapnil300303@gmail.com"><img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=F2EDE3" alt="Email" /></a>
@@ -19,6 +19,7 @@
 class Swapnil:
     based_in  = "Lucknow, India"
     studying  = "B.Tech CSE (AI & DS) @ IIIT Manipur, 2023-27, CGPA 8.40"
+    interning = "Prototyping Intern @ Magic Hour (remote, Dec 2026 - present)"
     interned  = ["ML Intern @ FlyRank AI", "Data Science Virtual Intern @ DecodeLabs"]
     capstone  = "MIRAGE: do malware image classifiers survive unseen families?"
     building  = "CVE Copilot, an LLM assistant for vulnerability triage"
@@ -103,6 +104,9 @@ I fix bugs in the AI tooling I use. I work on Windows, so many of my fixes are W
 <sub>[See all my pull requests →](https://github.com/search?q=author%3ASWAPI03+is%3Apr+-user%3ASWAPI03&type=pullrequests)</sub>
 
 <img src="assets/titles/05-experience.svg" width="100%" alt="Experience" />
+
+**Prototyping Intern · [Magic Hour](https://magichour.ai)** &nbsp;`Dec 2026 - present`<br />
+Remote. The offer came from my [ACE-Step 1.5 music evaluation](https://github.com/SWAPI03/acestep-music-eval); I'm now extending it to benchmark open-source music generation across instrumental and vocal modes.
 
 **Machine Learning Intern · FlyRank AI** &nbsp;`Jul 2026 - Aug 2026`<br />
 Applied Search Intelligence on FlyRank's anonymized search data (up to ~79M rows, queried through DuckDB). Built an expected-CTR model to score ranking opportunities. A client-holdout split showed it was memorizing clients (R² 0.14 on a random split, about 0 on held-out clients), so I shipped the transparent baseline rule and dropped a leaky feature. [Work repo](https://github.com/SWAPI03/flyrank-ai-internship)
